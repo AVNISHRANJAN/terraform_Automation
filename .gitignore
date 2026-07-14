@@ -1,0 +1,24 @@
+terraform.tfstate
+terraform.tfstate.backup
+terraform-automate-key.pem
+terraform-automate-key.pem pub
+terra-automate-key.pub
+terra-automate-key
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
